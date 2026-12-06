@@ -1,8 +1,8 @@
 # Hi, I’m Hemant 👋
 
-I’m an engineering leader and advisor. I help founders and engineering teams take AI products from pilot to production. I also build tools myself, from a desktop agent that can switch models to a tiny GPT I trained to understand what happens inside a transformer.
+I’m an engineering leader and a builder. I help founders and engineering teams take AI products from pilot to production. I also build tools myself, from a desktop agent that can switch models to a tiny GPT I trained to understand what happens inside a transformer.
 
-[Advisory](https://hemantvirmani.com) · [Engineering blog](https://blog.hemantvirmani.com) · [Personal site](https://hemant.virmani.me)
+[Fractional Engineering Leader](https://www.hemantvirmani.com) · [Engineering blog](https://blog.hemantvirmani.com) · [Personal site](https://hemant.virmani.me)
 
 ### On my workbench
 
@@ -19,6 +19,6 @@ Those experiences shape the questions I ask about AI today. What should the syst
 
 ### Selected writing
 
-- [How much authority should an AI agent have?](https://hemantvirmani.substack.com/p/how-much-authority-should-an-ai-agent)
-- [What production AI costs once people use it](https://hemantvirmani.substack.com/p/what-production-ai-costs-once-people)
-- [A practical learning roadmap for agentic AI on AWS](https://hemantvirmani.substack.com/p/a-practical-learning-roadmap-for)
+- [How much authority should an AI agent have?](https://blog.hemantvirmani.com/p/how-much-authority-should-an-ai-agent)
+- [What production AI costs once people use it](https://blog.hemantvirmani.com/p/what-production-ai-costs-once-people)
+- [A practical learning roadmap for agentic AI on AWS](https://blog.hemantvirmani.com/p/a-practical-learning-roadmap-for)
