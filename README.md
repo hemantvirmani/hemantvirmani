@@ -2,8 +2,8 @@
 
 I’m an engineering leader and a builder. I help founders and engineering teams take AI products from pilot to production. I also build tools myself, from a desktop agent that can switch models to a tiny GPT I trained to understand what happens inside a transformer.
 
+**Personal website** · [hemant.virmani.me](https://hemant.virmani.me)
 **Professional website** · [hemantvirmani.com](https://hemantvirmani.com) — Fractional Engineering Leader  
-**Personal website** · [hemant.virmani.me](https://hemant.virmani.me)  
 **X** · [@hemantvirmani](https://x.com/hemantvirmani)  
 **Engineering blog** · [blog.hemantvirmani.com](https://blog.hemantvirmani.com)
 
