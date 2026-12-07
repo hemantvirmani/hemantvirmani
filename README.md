@@ -4,7 +4,6 @@ I’m an engineering leader and a builder. I help founders and engineering teams
 
 **Personal website** · [hemant.virmani.me](https://hemant.virmani.me)
 **Professional website** · [hemantvirmani.com](https://hemantvirmani.com) — Fractional Engineering Leader  
-**X** · [@hemantvirmani](https://x.com/hemantvirmani)  
 **Engineering blog** · [blog.hemantvirmani.com](https://blog.hemantvirmani.com)
 
 ### On my workbench
